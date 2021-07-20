@@ -6,7 +6,7 @@ We organise Chemical Networks Projects in "repositories" on Github. Repositories
 
 So if you want to start a new Chemical Networks Project, you need to start a new repository, and give it a name that makes sense. Here's a screengrab of what you see when you create a repo.
 
-<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/Chemistry_TechOps_HowTo/blob/main/Screengrabs/Starting%20a%20Repository.png?raw=true" align="centre" height="190" ></a>
+<a href="url"><img src="https://github.com/StructuralGenomicsConsortium/Chemistry_TechOps_HowTo/blob/main/Screengrabs/Starting%20a%20Repository.png?raw=true" align="centre" height="500" ></a>
 
 For the Repo name, use "CNPX-(target)" where X is a number one larger than the previous CNP project, and the target protein is in the brackets; example: CNP3-HIPK4 is the third CNP, and targets HIPK4.
 
