@@ -1,1 +1,1 @@
-FAQs are [here](https://www.thesgc.org/sgc-open-chemistry-networks/faq).
+FAQs are [here](https://www.thesgc.org/sgc-open-chemistry-networks/faq) and should be posted in each repository/project somewhere.
