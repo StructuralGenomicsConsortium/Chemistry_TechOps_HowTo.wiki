@@ -11,8 +11,8 @@
 Set up a Google Doc with a permissions level that allows anyone with the link to edit. Copy the shareable link, then use tinyurl to create a short version of the URL that looks like tinyurl.com/SGC-CNPX where X is the number of the project you're starting. In the Google Doc set up the initial text to look like this:
 
 > This document is a living version of the paper describing the SGC Chemical Networks Project X (name of the Github project) and is the most up to date version of the paper. The URL for this page is (link) This document is editable. Upon milestones being reached a snapshot will be taken and the snapshot submitted as a preprint. The online project hub is (link). FAQs are [here](https://www.thesgc.org/sgc-open-chemistry-networks/faq).
-> Title  
-> Author List  
+Title  
+Author List  
 Abstract  
 Paper Body  
 Current Priority Action Items (5 or 10)  
