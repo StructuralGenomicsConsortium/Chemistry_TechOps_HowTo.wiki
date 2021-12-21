@@ -10,9 +10,15 @@ Open projects are built around communities of people who want to contribute. Som
 
 ## Start a Github Repository
 
-Get a Github account. Each project takes place in a Github repository, which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Chemistry Networks Project has the URL > github.com/StructuralGenomicsConsortium/(the short name of the project.)
+Get a Github account. Each project takes place in a Github repository, which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Chemistry Networks Project has a URL like github.com/StructuralGenomicsConsortium/(the short name of the project.)
 
 ## Establish the Project Team
+
+The core team and the extended community are both crucial. The core will involve people who are expected to be heavily invested in the project longer term. They will include the researchers who are contributing the original data, for example, and interested members of those teams. These are like the "founders" and should be listed on the front page ("readme") of the relevant repository along with affiliations and their Github user ID's. 
+
+In addition, for each project, there needs to be a **Sir James Murray Student Champion** and a **Pharma Industry Champion**. These roles are described in full on separate pages (see the wiki menu). In short, the student champion is a junior researcher who is responsible for project management. The pharma champion is a part-time consultant.
+
+Everything in all these projects will be openly available on Github, including all the shared files. To *contribute*, however, people will need to be added to Structural Genomics Consortium Github organisation, which is very easy to do. 
 
 ## Set Up The Living Paper
 
@@ -32,3 +38,18 @@ The idea behind the living paper is described in full here. In short: preprints 
 
 ## Use the Project Infrastructure
 
+You will need to use:
+
+1) Some means of sharing all your work - the details. This is typically an online Lab Notebook. It's essential that all the detail can be seen without having to sign in - that the work is Googleable. Sometimes contributors from the private sector may need to keep some details back. Everyone understands this, but all contributors must at all times maximise disclosure.
+
+2) Github, for discussions and updates. Github is used for more human-friendly summaries and discussions.
+
+3) The Living Paper, for the most comprehensive "story so far" and the route to clearly defined authorship.
+
+4) A compound registration system, to keep track of all the molecules in the project and their associated data.
+
+5) Social Media, for outreach.
+
+## A Note about Github
+
+Github is unusual in that almost everything is editable. On most pages it's possible to click an "edit" button and see how people are doing things. There is also a very large amount of help available, which you can usually most easily find by Googling your problem. There are also lots of existing contributors who can help you.
