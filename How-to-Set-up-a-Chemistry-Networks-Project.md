@@ -1,6 +1,12 @@
 ## Talk to People
 
+There are lots of people already involved in Chemistry Networks Projects who can advise how they work. The Head of the initiative is Mat Todd and the Head of the Structural Genomics Consortium is Aled Edwards. There is a general email address () but it's best, if you can, to correspond about everything openly. You can ask a question by starting an "Issue" (which is something where you might expect a solution, so that the Issue can be closed) or a "Discussion" (which is more open-ended) - the tabs for these are both above.
+
 ## Understand the Rules and the Need for Leadership
+
+For a description of the general idea, read the [Six Laws of Open Source Drug Discovery](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565). The most important ideas are that _all data and ideas are freely shared (in as near to real time as possible), anyone may participate and there will be no patents_. There is a [FAQs page](https://www.thesgc.org/sgc-open-chemistry-networks/faq) for the Chemistry Networks Projects and more detailed [T&Cs](https://www.thesgc.org/sgc-open-chemistry-networks/terms-of-use).
+
+Open projects are built around communities of people who want to contribute. Some people will contribute a lot, some much less. A core of the project will be funded, but many contributions will come _pro bono_. Either way, expect the need for leadership. A person, or people, will need to be in charge. That position comes not from some given "authority" but through being the most active contributor or coordinator. If a project lacks leadership, it's likely it won't go very far. But the leader can change. The leader of one project can be different from the leader of another, and the leader can be you.
 
 ## Start a Github Repository
 
