@@ -1,0 +1,3 @@
+Unless otherwise stated, the licence covering all the content in the SGC's Chemistry Network Projects is [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/), which is to say that you can do anything you like with all the content, including making money, provided you cite the source. This is the Wikipedia licence, and while it imperfectly covers some aspects of lab science, e.g. around sharing physical samples, it is easy to understand and captures the core idea.
+
+More details are available in the [Terms and Conditions](https://www.thesgc.org/sgc-open-chemistry-networks/terms-of-use).
