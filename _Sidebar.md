@@ -14,3 +14,5 @@
 ### FAQS
 
 [[Frequently Asked Questions]]
+
+[[Licence]]
