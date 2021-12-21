@@ -10,6 +10,8 @@ Open projects are built around communities of people who want to contribute. Som
 
 ## Start a Github Repository
 
+Get a Github account. Each project takes place in a Github repository, which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Chemistry Networks Project has the URL > github.com/StructuralGenomicsConsortium/(the short name of the project.)
+
 ## Establish the Project Team
 
 ## Set Up The Living Paper
