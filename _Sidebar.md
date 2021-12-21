@@ -6,6 +6,10 @@
 
 [[Rules of Participation]]
 
+[[Sir James Murray Student Champions]]
+
+[[Pharma Industry Champions]]
+
 
 ### FAQS
 
