@@ -1,4 +1,4 @@
-Each Chemistry Network Project will have a _"Sir James Murray Student Champion."_ The role of the Champion is a voluntary, part-time, online project manager. The primary responsibility of the Champion is to keep the online project in good order. Training will be provided as part of the work with the SGC community. Key responsibilities:
+Each Chemistry Network Project will have a _"Sir James Murray Student Champion."_ The role of the Champion is a voluntary, part-time, online project manager. The primary responsibility of the Champion is to keep the online project in good order - this is _incredibly important_. You have a lot of freedom to do what you want, but there are some things you should try and stay on top of (see the checklist below). Training will be provided as part of the work with the SGC community. Key responsibilities:
 
 * Maintain an up-to-date project status, on a communally edited wiki page on Github (like the one you're looking at);
 
