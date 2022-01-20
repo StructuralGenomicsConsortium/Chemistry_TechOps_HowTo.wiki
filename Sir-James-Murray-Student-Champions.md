@@ -27,3 +27,21 @@ The role would suit either an experimental lab student actually engaged in the p
 Champions will acquire valuable experience in managing a dynamic and innovative open science research project and will interact with leading scientists across the globe.
 
 You can read about the [background to the Student Champions](https://github.com/mattodd/blog/issues/6), as well as check the [central SGC page](https://www.thesgc.org/sgc-open-chemistry-networks/champions-program).
+
+### Typical Champion Checklist
+
+If you're a Champion, here is a list of things you might want to check each week:
+
+1. Have there been any new posts made on Github? Can those things be dealt with simply, or does someone need to do something? Does that person know?
+
+2. Have there been any emails going around between project contributors that need to be more visible? Can the contents be posted publicly on a Github Issue, or in the wiki? [Emails are not much use](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
+
+3. Is the date/time of the next online project meeting set? Are core people invited? Has it been advertised? Is there a clear agenda written down, and a link to the action items of the previous meeting? Does anyone need chasing for something that they agreed to deliver?
+
+4. Has any data come into the project? Is it publicly available somewhere (Github, a lab notebook, elsewhere)? Is the data in a re-useable and helpful format (e.g., Excel rather than PDF)? If not, can the raw data (rather than processed summaries) be obtained?
+
+5. Are any Github Issues dormant? Have any useful contents of the Issue been incorporated into the wiki, or a follow-up Issue? Does anything need rejuvenating, by pinging key people? If the Issue seems to have served its purpose, it can be closed provided a) it is linked, somewhere (usually the wiki) so that it is not orphaned, and b) a reason is provided when you close it that confirms it is no longer needed and why (and that it is not orphaned).
+
+6. Have there been any contributions to the living paper describing the project, or are there any outstanding items needed for the paper? Is it possible to reach out to someone to provide something for the paper - either writing or some supporting information.
+
+7. Should any new developments be advertised on social media? Are there any project requirements that might be solved by reaching out to someone, or via a social media post?
