@@ -1,4 +1,4 @@
-Each Chemistry Network Project will have a _"Pharma Champion."_ The role of the Pharma Champion is a voluntary, part-time, online project consultant. The primary responsibility of the Pharma Champion is to keep an eye on the strategic direction of the project. Key responsibilities:
+Each Open Chemistry Network Project will have a _"Pharma Champion."_ The role of the Pharma Champion is to be a voluntary, part-time, online project consultant for one project. The primary responsibility of the Pharma Champion is to keep an eye on the strategic direction of the research. Key responsibilities:
 
 * Attend an online, monthly project strategy meeting that looks at key recent data and outlines key next steps. This meeting would normally last an hour, but may be more or less depending on how busy the project is;
 
