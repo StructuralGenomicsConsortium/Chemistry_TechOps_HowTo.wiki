@@ -36,7 +36,7 @@ If you're a Champion, here is a list of things you might want to check each week
 
 2. **Emails**. Have there been any emails going around between project contributors that need to be more visible? Can the contents be posted publicly on a Github Issue, or in the wiki? [Emails are not much use](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
 
-3. **Meetings**. Is the date/time of the next online project meeting set? Are core people invited? Has it been advertised? Is there a clear agenda written down, and a link to the action items of the previous meeting? Does anyone need chasing for something that they agreed to deliver?
+3. **Meetings**. Is the date/time of the next online project meeting set? Are core people invited? Has it been advertised? Is there a clear agenda written down, and a link to the action items of the previous meeting? Does anyone need chasing for something that they agreed to deliver? Is the recording of the last meeting uploaded (e.g., to YouTube)?
 
 4. **Data**. Has any data come into the project? Is it publicly available somewhere (Github, a lab notebook, elsewhere)? Is the data in a re-useable and helpful format (e.g., Excel rather than PDF)? If not, can the raw data (rather than processed summaries) be obtained?
 
