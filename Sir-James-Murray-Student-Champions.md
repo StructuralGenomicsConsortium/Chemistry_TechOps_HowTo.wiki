@@ -32,7 +32,7 @@ You can read about the [background to the Student Champions](https://github.com/
 
 If you're a Champion, here is a list of things you might want to check each week:
 
-1. **Incomings**. Have there been any new posts made on Github? Can those things be dealt with simply, or does someone need to do something? Does that person know?
+1. **Incomings**. Have there been any new posts made on Github? Can those things be dealt with simply, or does someone need to do something? Does that person know? Is the project repository Readme (on the front page) still an accurate description of the project basics?
 
 2. **Emails**. Have there been any emails going around between project contributors that need to be more visible? Can the contents be posted publicly on a Github Issue, or in the wiki? [Emails are not much use](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
 
