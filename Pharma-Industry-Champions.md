@@ -12,11 +12,11 @@ Each Open Chemistry Network Project will have a _"Pharma Champion."_ The role of
 
 * (Optional) To promote the project, and the research needs of the project, in your professional network as you see fit.
 
-The total time commitment is expected to be approximately 3 hours per month.
+**Time commitment**: approximately 3 hours per month.
 
-Period of term: one year, renewable.
+**Period of term**: one year, renewable.
 
-Point of contact: SGC Head of Chemistry Networks, Matthew Todd, University College London.
+**Point of contact**: SGC Head of Chemistry Networks, Matthew Todd, University College London.
 
 There are [example Chemistry Networks Projects](https://github.com/StructuralGenomicsConsortium) that can be browsed. 
 
