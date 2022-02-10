@@ -26,7 +26,7 @@ The role would suit either an experimental lab student actually engaged in the p
 
 Champions will acquire valuable experience in managing a dynamic and innovative open science research project and will interact with leading scientists across the globe.
 
-You can read about the [background to the Student Champions](https://github.com/mattodd/blog/issues/6), as well as check the [central SGC page](https://www.thesgc.org/sgc-open-chemistry-networks/champions-program).
+You can read about the [background to the Student Champions](https://github.com/mattodd/blog/issues/6), as well as check the [central SGC page](https://www.thesgc.org/sgc-open-chemistry-networks/champions-program). [Chemistry World have featured the idea](https://www.chemistryworld.com/opinion/a-call-for-open-science-student-leaders/4015107.article).
 
 ### Champion Checklist
 
