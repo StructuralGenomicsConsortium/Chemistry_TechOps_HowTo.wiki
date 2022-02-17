@@ -4,7 +4,7 @@ You will need to use:
 
 1) Some means of sharing all your work - the details. This is typically an online Lab Notebook. It's essential that all the detail can be seen without having to sign in - that the work is Googleable. Sometimes contributors from the private sector may need to keep some details back. Everyone understands this, but all contributors must at all times maximise disclosure. You can use any online lab notebook. SGC Open Chemistry Networks have an agreement with Labarchives (LA) that means you can use LA to record all your work. It's then easy to link from Github to your ELN.
 
-2) Github, used for discussions and updates. Github is used for more human-friendly summaries and discussions.
+2) Github, used for discussions and updates. Github is used for more human-friendly summaries and discussions. It is also used for hosting useful files, but it's no substitute for a lab notebook.
 
 3) The Living Paper, for the most comprehensive "story so far" and the route to clearly defined authorship.
 
