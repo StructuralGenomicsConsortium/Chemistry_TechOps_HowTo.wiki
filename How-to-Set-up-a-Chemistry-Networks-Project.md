@@ -1,6 +1,16 @@
-## Talk to People
+## Summary of Project Infrastructure
 
-There are lots of people already involved in Chemistry Networks Projects who can advise how they work. The Head of the initiative is Mat Todd and the Head of the Structural Genomics Consortium is Aled Edwards. There is a general email address (chemistry@thesgc.org) but it's best, if you can, to correspond about everything openly. You can ask a question by starting an "Issue" (which is something where you might expect a solution, so that the Issue can be resolved, or "closed") or a "Discussion" (which is more open-ended) - the tabs for these are both above.
+You will need to use:
+
+1) Some means of sharing all your work - the details. This is typically an online Lab Notebook. It's essential that all the detail can be seen without having to sign in - that the work is Googleable. Sometimes contributors from the private sector may need to keep some details back. Everyone understands this, but all contributors must at all times maximise disclosure. You can use any online lab notebook. SGC Open Chemistry Networks have an agreement with Labarchives (LA) that means you can use LA to record all your work. It's then easy to link from Github to your ELN.
+
+2) Github, used for discussions and updates. Github is used for more human-friendly summaries and discussions.
+
+3) The Living Paper, for the most comprehensive "story so far" and the route to clearly defined authorship.
+
+4) A compound registration system, to keep track of all the molecules in the project and their associated data. This is being set up now.
+
+5) Social Media, for outreach.
 
 ## Understand the Rules and the Need for Leadership
 
@@ -46,18 +56,6 @@ Link to SI document (this is a new Google doc) and the filestore (a folder on Gi
 
 The idea behind the living paper is described in full here (link needed). In short: preprints are posted (which are snapshots of the living paper) at the beginning of the project, when key progress is made, and at the end of the project. The aim of the preprints is to provide a Story So Far, and to clarify who has contributed to the project sufficiently to warrant authorship. It is expected that the initial and final preprints would be peer-reviewed and independently published as papers in an open access journal.
 
-## Summary of Project Infrastructure
+## Talk to People!
 
-You will need to use:
-
-1) Some means of sharing all your work - the details. This is typically an online Lab Notebook. It's essential that all the detail can be seen without having to sign in - that the work is Googleable. Sometimes contributors from the private sector may need to keep some details back. Everyone understands this, but all contributors must at all times maximise disclosure. You can use any online lab notebook. SGC Open Chemistry Networks have an agreement with Labarchives (LA) that means you can use LA to record all your work. It's then easy to link from Github to your ELN.
-
-2) Github, used for discussions and updates. Github is used for more human-friendly summaries and discussions.
-
-3) The Living Paper, for the most comprehensive "story so far" and the route to clearly defined authorship.
-
-4) A compound registration system, to keep track of all the molecules in the project and their associated data. This is being set up now.
-
-5) Social Media, for outreach.
-
-
+There are lots of people already involved in Chemistry Networks Projects who can advise how they work. The Head of the initiative is Mat Todd and the Head of the Structural Genomics Consortium is Aled Edwards. There is a general email address (chemistry@thesgc.org) but it's best, if you can, to correspond about everything openly. You can ask a question by starting an "Issue" (which is something where you might expect a solution, so that the Issue can be resolved, or "closed") or a "Discussion" (which is more open-ended) - the tabs for these are both above.
