@@ -8,10 +8,6 @@ For a description of the general idea, read the [Six Laws of Open Source Drug Di
 
 Open projects are built around communities of people who want to contribute. Some people will contribute a lot, some much less. A core of the project will be funded, but many contributions will come _pro bono_. Either way, expect the need for leadership. A person, or people, will need to be in charge. That position comes not from some given "authority" but through being the most active contributor or coordinator. If a project lacks leadership, it's likely it won't go very far or very fast. But the leader can change. The leader of one project can be different from the leader of another, and the leader can be you.
 
-## Start a Github Repository
-
-Get a Github account. Each project takes place in a Github repository (you're looking at one now), which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Chemistry Networks Project has a URL like github.com/StructuralGenomicsConsortium/(the short name of the project.)
-
 ## Establish the Project Team
 
 The core team and the extended community are both crucial. The core will involve people who are expected to be heavily invested in the project longer term. They will include the researchers who are contributing the original data, for example, and interested members of those teams. These are like the "founders" and should be listed on the front page (the "readme") of the relevant repository along with affiliations and their Github user ID's so that everyone knows who's who.
@@ -21,6 +17,8 @@ In addition, for each project, there needs to be a **Sir James Murray Student Ch
 Everything in all these projects will be openly available on Github, including all the shared files. To *contribute*, however, (i.e. to write things or add files) people will need to be added to Structural Genomics Consortium Github [list of people](https://github.com/orgs/StructuralGenomicsConsortium/people), which is very easy to do. 
 
 ## Github Basics
+
+First thing: get a Github account. Each project takes place in a Github repository (you're looking at one now), which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Open Chemistry Networks Project has a URL like github.com/StructuralGenomicsConsortium/(the short name of the project.)
 
 You can read about where projects are up to on the wiki. You can read what people are talking about in the Issues.
 
