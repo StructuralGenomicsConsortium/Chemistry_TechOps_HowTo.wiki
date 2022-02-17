@@ -28,7 +28,9 @@ Everything in all these projects will be openly available on Github, including a
 
 ## Github Basics
 
-First thing: get a Github account. Each project takes place in a Github repository (you're looking at one now), which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Open Chemistry Networks Project has a URL like github.com/StructuralGenomicsConsortium/(the short name of the project.)
+First thing: get a Github account. It's not spammy, and you can control how you get email alerts to new content.
+
+Each project takes place in a Github repository (you're looking at one now), which will need creating for new projects. There is a separate page on repositories in this wiki (see the menu on the right), but ultimately each SGC Open Chemistry Networks Project has a URL like github.com/StructuralGenomicsConsortium/(the short name of the project.)
 
 You can read about where projects are up to on the wiki. You can read what people are talking about in the Issues.
 
