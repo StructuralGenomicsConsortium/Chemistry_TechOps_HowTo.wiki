@@ -8,7 +8,7 @@ Issues work very well because you can cite other Issues with the "#" symbol and 
 
 An issue can be closed when it is no longer serving an active purpose, and when the key information or decisions have been incorporated into the project in some other way. Usually this means that the data have been added to the wiki, or the discussion has been resolved and actions taken, or the discussion has been taken on to a new Issue.
 
-When closing an issue you must add a comment about why you're closing the issue, and what actions have been taken to ensure the Issue is not longer needed (e.g. "data incorporated into wiki" or "discussion has been taken on to issue #XX").
+When closing an issue _you must add a comment about why you're closing the issue_, and what actions have been taken to ensure the Issue is not longer needed (e.g. "data incorporated into wiki" or "discussion has been taken on to issue #XX").
 
 ### Things That Can Go Wrong with Issues for Chemists
 
