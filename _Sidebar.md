@@ -6,6 +6,8 @@
 
 [[Repositories]]
 
+[[Issues]]
+
 [[Rules of Participation]]
 
 [[Sir James Murray Student Champions]]
