@@ -14,6 +14,8 @@
 
 [[Pharma Industry Champions]]
 
+[[Other Resources]]
+
 
 ### FAQS
 
