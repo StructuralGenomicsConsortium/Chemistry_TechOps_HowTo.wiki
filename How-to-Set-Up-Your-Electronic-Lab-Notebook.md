@@ -6,7 +6,7 @@ The SGC Labarchives works on the UK Labarchives server. So:
 
 2) If you already have a UK Labarchives account, then you can either get yourself invited to the SGC notebook by a notebook owner or administrator (if you know one, otherwise send a request to chemistry@thesgc.org) OR you can sign up for an additional Labarchives UK account (using an email address that is different to the one you used for your regular Labarchives UK account) using [this link](https://uk-mynotebook.labarchives.com/sitesignup?site_code=ramp22red) to do so.
 
-3) If you have a Labarchives account via another institution, or you have a non-UK Labarchives account, then contact an existing notebook admin/owner (or email chemistry@thesgc.org) and ask to be invited to an SGC notebook (NO?) ...then sign up for a new UK account using [this link](https://uk-mynotebook.labarchives.com/sitesignup?site_code=ramp22red). (You should ensure that your participation in OCN follows your institutions' policies regarding this type of open research collaboration.)
+3) If you have a Labarchives account via another institution, or you have a non-UK Labarchives account, then you can either contact an existing SGC notebook admin/owner (or email chemistry@thesgc.org) and ask to be invited to an SGC notebook or you can sign up for a new UK account using [this link](https://uk-mynotebook.labarchives.com/sitesignup?site_code=ramp22red). (You should ensure that your participation in OCN follows your institutions' policies regarding this type of open research collaboration.)
 
 You'll know this has worked since then your Labarchives list of notebooks will include an SGC notebook, and you will see (when you go there) the SGC logo in the top left.
 
