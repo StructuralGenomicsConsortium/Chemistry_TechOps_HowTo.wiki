@@ -30,13 +30,13 @@ You can read about the [background to the Student Champions](https://github.com/
 
 ### Champion Checklist
 
-If you're a Champion, here is a list of things you might want to check each week:
+If you're a Champion, here is a list of things you could check each week:
 
 1. **Incomings**. Have there been any new posts made on Github? Can those things be dealt with simply, or does someone need to do something? Does that person know? Is the project repository Readme (on the front page) still an accurate description of the project basics?
 
 2. **Emails**. Have there been any emails going around between project contributors that need to be more visible? Can the contents be posted publicly on a Github Issue, or in the wiki? [Emails are not much use](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
 
-3. **Meetings**. Is the date/time of the next online project meeting set? Are core people invited? Has it been advertised? Is there a clear agenda written down, and a link to the action items of the previous meeting? Does anyone need chasing for something that they agreed to deliver? Is the recording of the last meeting uploaded (e.g., to YouTube)?
+3. **Meetings**. Is the recording of the last meeting uploaded (e.g., to YouTube)? Does anyone need gently chasing for something that they agreed to deliver? Is the date/time of the next online project meeting set? Are core people invited? Has it been advertised? Is there a clear agenda written down, and a link to the action items of the previous meeting?  
 
 4. **Data**. Has any data come into the project? Is it publicly available somewhere (Github, a lab notebook, elsewhere)? Is the data in a re-useable and helpful format (e.g., Excel rather than PDF)? If not, can the raw data (rather than processed summaries) be obtained?
 
