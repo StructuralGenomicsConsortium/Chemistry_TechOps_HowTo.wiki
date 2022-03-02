@@ -8,6 +8,8 @@
 
 [[Issues]]
 
+[[Meetings]]
+
 [[Rules of Participation]]
 
 [[Sir James Murray Student Champions]]
