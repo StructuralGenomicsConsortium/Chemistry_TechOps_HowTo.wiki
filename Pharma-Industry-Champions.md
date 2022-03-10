@@ -20,7 +20,7 @@ Each Open Chemistry Network Project will have a _"Pharma Champion."_ The role of
 
 There are [example Chemistry Networks Projects](https://github.com/StructuralGenomicsConsortium) that can be browsed. 
 
-The post of Pharma Champion does not overlap with the Sir James Murray Student Champion, which is less of a strategic consultancy role and is more related to project coordination.
+The post of Pharma Champion does not overlap with that of the [Sir James Murray Student Champion](https://github.com/StructuralGenomicsConsortium/Chemistry_TechOps_HowTo/wiki/Sir-James-Murray-Student-Champions), which is less of a strategic consultancy role and is more related to project coordination.
 
 If you are interested, please reach out to Mat Todd in the first instance (matthew.todd@ucl.ac.uk), or contact the SGC Chemistry Team (chemistry@thesgc.org) or reach out to other contacts at the SGC itself whom you may already know.
 
