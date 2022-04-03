@@ -12,7 +12,7 @@ Examples of Issues related to successful online meetings may be seen [here](http
 
 When the Issue is essentially complete, forward it to the Pharma Champion (or tag them) so that they are alerted to the need to review materials before the meeting.
 
-Advertise the meeting on social media using the hashtags #SGC-OCN and/or #SGCchem.
+Advertise the meeting on social media using the hashtags #SGC-OCN and/or #SGCchem. Tag the Twitter accounts @thesgconline and/or @target2035. Try to include a picture, e.g. a screenshot of a molecule/graph/gel/person.
 
 ### Running the meeting
 
