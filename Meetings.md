@@ -12,6 +12,8 @@ Examples of Issues related to successful online meetings may be seen [here](http
 
 When the Issue is essentially complete, forward it to the Pharma Champion (or tag them) so that they are alerted to the need to review materials before the meeting.
 
+Advertise the meeting on social media using the hashtags #SGC-OCN and/or #SGCchem.
+
 ### Running the meeting
 
 Before you start recording, remind everyone that the meeting will be recorded and placed in a public location.
@@ -24,7 +26,7 @@ As Student Champion, you are Chair, which means you are empowered to make decisi
 
 Annotate the meeting Issue with any key points that have arisen, and assign tasks to people accordingly. This forms the crucial monthly To Do list for many members of the team.
 
-Download the meeting recording and upload it to Youtube tagged with "#openscience" and "#SGCOCN" as well as any other tags you want to use, such as the acronym of your target (e.g. "#RBBP4"). These tags are important since they allow the videos to be found, even when they are not being uploaded from a single account.
+Download the meeting recording and upload it to Youtube tagged with "#openscience" and the hashtags #SGC-OCN and/or #SGCchem as well as any other tags you want to use, such as the acronym of your target (e.g. "#RBBP4"). These tags are important since they allow the videos to be found, even when they are not being uploaded from a single account.
 
 
 Note that there may well be other, smaller project meetings needed as necessary, to decide key things. It's up to the discretion of the Student Champion whether these are also recorded.
