@@ -1,6 +1,10 @@
 ### What are Repositories?
 
-We organise Chemical Networks Projects in "repositories" on Github. Repositories ("repos") keep everything related to a particular target in one place; the different sections are shown as tabs above. "Code" contains the shared file store and the "front page" README info. "Issues" are where we discuss things. The wiki is for project status, etc.
+We organise Chemical Networks Projects in "repositories" on Github. Repositories ("repos") keep everything related to a particular target in one place. So, usually, one target (or perhaps one screen) is the subject of one repository.
+
+The different sections of a repo are shown above - the tabs near the top of the page. "Code" contains the shared file store and the "front page" README info. "Issues" are where we discuss things. The wiki is for project status, etc.
+
+We posted a [video](https://www.youtube.com/watch?v=25C7itYrpVY) of how to get started with Github and repositories. 
 
 ### Starting a Project Repository
 
